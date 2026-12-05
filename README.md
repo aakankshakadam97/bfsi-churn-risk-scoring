@@ -83,9 +83,9 @@ bfsi-churn-risk-scoring/
 | Metric | Logistic Regression | Random Forest (tuned) |
 |---|---|---|
 | ROC-AUC | 0.9824 | 0.9813 |
-| Precision | — | 0.8974 |
-| Recall | — | 0.8621 |
-| F1 Score | — | 0.8794 |
+| Precision | 0.8970 | 0.8974 |
+| Recall | 0.8621 | 0.8621 |
+| F1 Score | 0.8791 | 0.8794 |
 Random Forest was selected as the production model for its balance of precision and recall on the minority (churn) class after SMOTE balancing, despite a marginally lower ROC-AUC than Logistic Regression.
 ---
 
